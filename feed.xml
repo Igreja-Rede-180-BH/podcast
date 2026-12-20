@@ -6,7 +6,7 @@
     <description>Podcast dedicado a divulgação de mensagens da igreja sede da Rede 180.</description>
     <link>https://igreja-rede-180-bh.github.io/podcast/</link>
     <generator>Portal de áudio</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 14:40:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:55:02 GMT</lastBuildDate>
     <author>Igreja Rede 180</author>
     <copyright>Igreja Rede 180</copyright>
     <language>pt-br</language>
@@ -15,7 +15,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:owner>
       <itunes:name>Igreja Rede 180</itunes:name>
-      <itunes:email />
+      <itunes:email>igrejarede180podcast@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Religion &amp; Spirituality">

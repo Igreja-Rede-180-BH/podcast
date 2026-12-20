@@ -6,7 +6,7 @@
     <description>Podcast dedicado a divulgação de mensagens da igreja sede da Rede 180.</description>
     <link>https://igreja-rede-180-bh.github.io/podcast/</link>
     <generator>Portal de áudio</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 21:55:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:03:35 GMT</lastBuildDate>
     <author>Igreja Rede 180</author>
     <copyright>Igreja Rede 180</copyright>
     <language>pt-br</language>
@@ -23,6 +23,22 @@
     </itunes:category>
     <itunes:image href="https://igreja-rede-180-bh.github.io/podcast/capa.jpg" />
     <podcast:guid>11e84af7-2966-5dd6-a9bc-d5f4a585281a</podcast:guid>
+    <item>
+      <title>A missão por Pr Washington Lima</title>
+      <description>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 20/12/2026&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/rede180bh-20261220-a-missao-por-pr-washington-lima-7c6a3141</link>
+      <guid isPermaLink="false">7c6a3141-3169-4f60-a4de-3ecef376c217</guid>
+      <dc:creator>Igreja Rede 180</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 15:30:24 GMT</pubDate>
+      <enclosure url="https://op3.dev/e,pg=11e84af7-2966-5dd6-a9bc-d5f4a585281a/archive.org/download/rede180bh-20261220-a-missao-por-pr-washington-lima-7c6a3141/rede180bh-20261220-a-missao-por-pr-washington-lima-7c6a3141.mp3" length="55773675" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 20/12/2026&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:58:05</itunes:duration>
+      <itunes:image href="https://archive.org/download/rede180bh-20261220-a-missao-por-pr-washington-lima-7c6a3141/capa.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>O Reino por Pr Washington Lima</title>
       <description>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 13/12/2026&lt;/p&gt;
@@ -997,6 +1013,22 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>00:35:58</itunes:duration>
       <itunes:image href="https://archive.org/download/rede180bh-20251126-pastorais-da-rede-a-expressao-da-musica-por-pr-was-4189b3d8/capa.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Pastorais da Rede | A centralidade da Palavra por Pr. Washington Lima</title>
+      <description>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 16/11/2025&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/rede180bh-20251117-pastorais-da-rede-a-centralidade-da-palavra-por-pr-9f25a53d</link>
+      <guid isPermaLink="false">9f25a53d-d902-4b9b-8e7f-e9872426ade4</guid>
+      <dc:creator>Igreja Rede 180</dc:creator>
+      <pubDate>Mon, 17 Nov 2025 23:56:42 GMT</pubDate>
+      <enclosure url="https://op3.dev/e,pg=11e84af7-2966-5dd6-a9bc-d5f4a585281a/archive.org/download/rede180bh-20251117-pastorais-da-rede-a-centralidade-da-palavra-por-pr-9f25a53d/rede180bh-20251117-pastorais-da-rede-a-centralidade-da-palavra-por-pr-9f25a53d.mp3" length="30561436" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 16/11/2025&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:48:55</itunes:duration>
+      <itunes:image href="https://archive.org/download/rede180bh-20251117-pastorais-da-rede-a-centralidade-da-palavra-por-pr-9f25a53d/capa.jpg" />
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>

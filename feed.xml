@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <atom:link href="https://igreja-rede-180-bh.github.io/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <title>Igreja Rede 180</title>
+    <description>Podcast dedicado a divulgação de mensagens da igreja sede da Rede 180.</description>
+    <link>https://igreja-rede-180-bh.github.io/podcast/</link>
+    <generator>Portal de áudio</generator>
+    <lastBuildDate>Sun, 20 Dec 2026 14:40:48 GMT</lastBuildDate>
+    <author>Igreja Rede 180</author>
+    <copyright>Igreja Rede 180</copyright>
+    <language>pt-br</language>
+    <itunes:author>Igreja Rede 180</itunes:author>
+    <itunes:summary>Podcast dedicado a divulgação de mensagens da igreja sede da Rede 180.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>Igreja Rede 180</itunes:name>
+      <itunes:email />
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Christianity" />
+    </itunes:category>
+    <itunes:image href="https://igreja-rede-180-bh.github.io/podcast/capa.jpg" />
+    <podcast:guid>11e84af7-2966-5dd6-a9bc-d5f4a585281a</podcast:guid>
+    <item>
+      <title>O Reino por Pr Washington Lima</title>
+      <description>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 13/12/2026&lt;/p&gt;
+</description>
+      <link>https://archive.org/details/rede180bh-20261214-o-reino-por-pr-washington-lima-64f60182</link>
+      <guid isPermaLink="false">64f60182-7e56-4036-a3a9-5e14fe7a93e6</guid>
+      <dc:creator>Igreja Rede 180</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 11:35:41 GMT</pubDate>
+      <enclosure url="https://op3.dev/e,pg=11e84af7-2966-5dd6-a9bc-d5f4a585281a/archive.org/download/rede180bh-20261214-o-reino-por-pr-washington-lima-64f60182/rede180bh-20261214-o-reino-por-pr-washington-lima-64f60182.mp3" length="39799467" type="audio/mpeg" />
+      <itunes:summary>&lt;p&gt;Sermão ministrado na Igreja Rede 180 em 13/12/2026&lt;/p&gt;
+</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:41:27</itunes:duration>
+      <itunes:image href="https://archive.org/download/rede180bh-20261214-o-reino-por-pr-washington-lima-64f60182/capa.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

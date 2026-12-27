@@ -6,7 +6,7 @@
     <description>Podcast dedicado a divulgação de mensagens da igreja sede da Rede 180.</description>
     <link>https://igreja-rede-180-bh.github.io/podcast/</link>
     <generator>Portal de áudio</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 15:03:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:24:11 GMT</lastBuildDate>
     <author>Igreja Rede 180</author>
     <copyright>Igreja Rede 180</copyright>
     <language>pt-br</language>
@@ -36,7 +36,7 @@
 </itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>00:33:43</itunes:duration>
-      <itunes:image href="https://igreja-rede-180-bh.github.io/podcast/capa.jpg" />
+      <itunes:image href="https://igreja-rede-180-bh.github.io/podcast/imagens/ep-cristo-em-vos-a-esperanca-da-gloria-pr-w-20261227-e7d91fae.jpg" />
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
